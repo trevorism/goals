@@ -1,3 +1,9 @@
+## 0.14.0
+
+Verify access and session tokens with the shared `TokenVerifier` (micronaut-utility-beans 2.3.0 and micronaut-ui-auth
+1.3.0): RS256 tokens signed by a key in auth's published key set are accepted alongside legacy HS512 tokens, which
+still need `signingKey`.
+
 ## 0.13.0
 
 - Daily yes/no habits can have a times-per-week goal, such as "run 3× a week". Each week counts as met once it reaches that many Yes days, and as missed once it can no longer get there; weeks still open are left out. Cards show "3 of 4 weeks met · this week 2 of 3", the chart shows Yes days per week against the goal, and streaks count weeks.
