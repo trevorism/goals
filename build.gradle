@@ -25,7 +25,7 @@ buildscript {
 plugins {
     id("groovy")
     id("com.gradleup.shadow") version "9.6.1"
-    id("io.micronaut.application") version "5.0.2"
+    id("io.micronaut.application") version "5.1.0"
     id("com.github.node-gradle.node") version "7.1.0"
     id("jacoco")
 }
@@ -60,8 +60,8 @@ dependencies {
         exclude module:"slf4j-nop"
     }
 
-    implementation 'com.trevorism:micronaut-utility-beans:3.0.0'
-    implementation 'com.trevorism:micronaut-ui-auth:2.0.0'
+    implementation 'com.trevorism:micronaut-utility-beans:3.0.1'
+    implementation 'com.trevorism:micronaut-ui-auth:2.0.1'
     implementation ('com.trevorism:datastore-client:4.2.1'){
         exclude module:"slf4j-nop"
     }
@@ -71,7 +71,7 @@ dependencies {
     testImplementation 'com.fasterxml.jackson.core:jackson-databind'
     acceptanceImplementation 'io.cucumber:cucumber-groovy:6.10.4'
     acceptanceImplementation 'com.trevorism:secure-http-utils:3.3.0'
-    acceptanceImplementation 'com.google.code.gson:gson:2.14.0'
+    acceptanceImplementation 'com.google.code.gson:gson:2.15.0'
 }
 
 application {
