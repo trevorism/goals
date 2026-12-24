@@ -1,6 +1,8 @@
 runtime: java25
 service: goals
 entrypoint: java -jar goals-all.jar
+automatic_scaling:
+  max_concurrent_requests: 20
 handlers:
   - url: /.*
     secure: always
