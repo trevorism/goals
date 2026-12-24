@@ -60,7 +60,7 @@ dependencies {
         exclude module:"slf4j-nop"
     }
 
-    implementation 'com.trevorism:micronaut-utility-beans:3.0.2'
+    implementation 'com.trevorism:micronaut-utility-beans:3.0.3'
     implementation 'com.trevorism:micronaut-ui-auth:2.0.1'
     implementation ('com.trevorism:datastore-client:4.2.1'){
         exclude module:"slf4j-nop"
